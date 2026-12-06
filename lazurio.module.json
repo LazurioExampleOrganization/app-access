@@ -15,5 +15,6 @@
   "apps": [
     "app/v1/package.json"
   ],
-  "default_app": "app/v1/package.json"
+  "default_app": "app/v1/package.json",
+  "unexpected_field_for_the_check": true
 }
